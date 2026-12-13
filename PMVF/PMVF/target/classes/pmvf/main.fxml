@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<VBox spacing="8" prefWidth="500" style="-fx-padding: 15;"
+      xmlns:fx="http://javafx.com/fxml" fx:controller="pmvf.Controller">
+
+    <Label text="Step 1: Who are you, and who do you want to verify?" style="-fx-font-weight: bold;"/>
+    <TextField fx:id="myName" promptText="Your name"/>
+    <TextField fx:id="myNid" promptText="Your NID"/>
+    <TextField fx:id="targetNid" promptText="NID of the person to verify"/>
+    <Button text="Request OTP" onAction="#onRequest"/>
+    <Label fx:id="smsLabel" wrapText="true" style="-fx-text-fill: blue;"/>
+
+    <Label text="Step 2: Consent (OTP sent to the other person)" style="-fx-font-weight: bold;"/>
+    <TextField fx:id="otpField" promptText="Enter OTP"/>
+    <Button fx:id="verifyBtn" text="Verify" onAction="#onVerify" disable="true"/>
+    <Label fx:id="msgLabel" wrapText="true" style="-fx-text-fill: red;"/>
+
+    <TextArea fx:id="result" editable="false" prefRowCount="14" style="-fx-font-family: monospace;"/>
+</VBox>

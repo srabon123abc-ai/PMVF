@@ -1,0 +1,6 @@
+# name|nid|father|dob|address|occupation|phone
+Rahim Uddin|1990123456789|Abdul Jalil|1990-04-12|House 12, Mirpur, Dhaka|Software Engineer|01711000001
+Karim Hossain|1985987654321|Abul Hossain|1985-09-03|Sadar Road, Barishal|Businessman|01711000002
+Nusrat Jahan|1995111222333|Mohammad Ali|1995-01-25|Zindabazar, Sylhet|Teacher|01711000003
+Tania Akter|1992444555666|Shamsul Haque|1992-07-18|Agrabad, Chattogram|Doctor|01711000004
+Sadia Islam|2000555666777|Rafiqul Islam|2000-11-02|Rajshahi Sadar|Student|01711000005
